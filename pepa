@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Facebook Ads Tracker 2</title>
+  <style>
+    body{font-family:Arial,sans-serif;background:#f9f9f9;margin:0;padding:20px;display:flex;justify-content:center;align-items:center}
+    .tracker{background:#fff;padding:20px;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,.15);width:520px;text-align:center}
+    h1{font-size:20px;margin:0 0 12px;color:#333}
+  </style>
+</head>
+<body>
+  <div class="tracker">
+    <h1>Gasto en Facebook Ads (Últimos 7 días)</h1>
+    <div id="fb-root"></div>
+    <script async defer src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v7.0"></script>
+    <div class="fb-ad-library-spend-tracker"
+         data-country="CL"
+         data-page-ids="176120909450236,1496045343798762,232758476801257,783513098173045"
+         data-time-preset="last_7_days"
+         data-width="500"></div>
+  </div>
+</body>
+</html>
